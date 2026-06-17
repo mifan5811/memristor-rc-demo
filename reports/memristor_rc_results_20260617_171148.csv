@@ -1,0 +1,16 @@
+sweep,value,task,mask_levels,reservoir_size,accuracy
+mask_levels,binary,mitbih208,2,64,0.7444
+mask_levels,ternary,mitbih208,3,64,0.7778
+mask_levels,4-level,mitbih208,4,64,0.7444
+mask_levels,8-level,mitbih208,8,64,0.7333
+read_noise,0.00,mitbih208,8,64,0.7667
+read_noise,0.01,mitbih208,8,64,0.7333
+read_noise,0.03,mitbih208,8,64,0.6222
+read_noise,0.06,mitbih208,8,64,0.5
+read_noise,0.10,mitbih208,8,64,0.5
+read_noise,0.15,mitbih208,8,64,0.4333
+reservoir_size,16,mitbih208,8,16,0.6778
+reservoir_size,32,mitbih208,8,32,0.6778
+reservoir_size,64,mitbih208,8,64,0.7333
+reservoir_size,96,mitbih208,8,96,0.6889
+reservoir_size,128,mitbih208,8,128,0.7111
